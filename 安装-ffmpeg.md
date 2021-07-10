@@ -52,6 +52,7 @@ libpostproc    55.  9.100 / 55.  9.100
 ```
 brew options homebrew-ffmpeg/ffmpeg/ffmpeg
 ```
+安装.
 ```
 brew install homebrew-ffmpeg/ffmpeg/ffmpeg --with-<option1> --with-<option2> ...
 ```
